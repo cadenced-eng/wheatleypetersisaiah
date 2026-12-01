@@ -52,7 +52,7 @@ Word Count: 828
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Great God, what light’ning flashes from thine eyes?
 <br>What pow’r withstands if thou indignant rise?
   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Against thy _Zion_{% include essay/feature/aside.html text="A hill mentioned in the _Old Testament,_ that is used figuratively in _The Bible_ and biblically influenced works. It is often characterized as a "heavenly city," and personified as a young woman (“Zion,” Britannica). A notable deviantion from the paraphrased verses in _Isaiah,_ which makes no mention of Zion." %} though her foes may rage,
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Against thy _Zion_{% include essay/feature/aside.html text="A hill mentioned in the _Old Testament,_ that is used figuratively throughout _The Bible_ and in biblically influenced works. It is often characterized as a "heavenly city," and personified as a young woman (“Zion,” Britannica). A notable deviantion from the paraphrased verses in _Isaiah,_ which make no mention of Zion." %} though her foes may rage,
 <br>And all their cunning, all their strength engage,
 <br>Yet she serenely on thy bosom lies,
 <br>Smiles at their arts, and all their force defies.
