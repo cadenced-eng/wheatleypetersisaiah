@@ -73,7 +73,7 @@ Word Count: 828
 
 {% include essay/feature/image-gallery.html objectid="https://upload.wikimedia.org/wikipedia/commons/9/98/Old_South_Meeting_House%2C_Boston%2C_MA%2C_2023-02-21_01.jpg" alt="A photograph of the outside of modern day Old South Meeting House in Boston, Massachusetts, USA." caption="Modern day Old South Meeting House in Boston, Massachusetts, USA." source="Chris Woodrich, WikiMedia. CC BY-SA 4.0." width="70" %}
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The references to the “dread image of the Pow'r of war” in “Isaiah lxiii. 1-8” (Wheatley Peters line 6), a poem written to mimic a biblical prophecy of a battle preceding an utopia, would align with this belief that the success of the colonies in the Revolutionary War would bring with it emancipation. Wheatley Peters's political engagement and abolitionist advocacy only became more explicit and forthright after her emancipation, including [a letter to Reverend Samson Occum,](https://www.amrevmuseum.org/news/in-the-news-1774-newspaper-printing-of-phillis-wheatley-s-letter-rebuking-slavery) a “popular Mohegan minister” and advocate for both Indigenous and Black Americans, that “was published in the Connecticut Gazette and then widely circulated in New England newspapers,” where she very publically disparaged the practice, and asserted the innate desire for freedom in all human beings, drawing again on biblical parralels to story of _Exodus_ (Erkkila 364-365). It is clear to see that Wheatley Peters was hopeful that the freedom she imagined in the last lines of "Isaiah lxiii. 1-8" would come to pass, and that her poetry was an integral part of her efforts to realize it, crafting in her art the image of a better world that gave her the momentum to advocate for its existence.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The references to the “dread image of the Pow'r of war” in “Isaiah lxiii. 1-8” (Wheatley Peters line 6), a poem written to mimic a biblical prophecy of a battle preceding an utopia, would align with this belief that the success of the colonies in the Revolutionary War would bring with it the end of slavery. Wheatley Peters's political engagement and abolitionist advocacy only became more explicit and forthright after her own emancipation, including [a personal letter she addressed to Reverend Samson Occum,](https://www.amrevmuseum.org/news/in-the-news-1774-newspaper-printing-of-phillis-wheatley-s-letter-rebuking-slavery) a “popular Mohegan minister” and advocate for both Indigenous and Black Americans, that “was published in the Connecticut Gazette and then widely circulated in New England newspapers,” where she very publically disparaged the practice of slavery, and asserted the innate desire for freedom in all human beings, drawing again on biblical parralels, this time to story of _Exodus_ (Erkkila 364-365). It is clear to see that Wheatley Peters was hopeful that the society she imagined in the last lines of "Isaiah lxiii. 1-8" would come to pass, and that her poetry was an integral part of her efforts to realize it, crafting in her art the image of a better world and, with it, momentum to advocate for its existence.
 
 Word count: 837
 
@@ -83,7 +83,7 @@ Britannica Editors. "Edom". _Encyclopedia Britannica,_ 25 Jun. 2026, https://www
 
 —. "Zion". _Encyclopedia Britannica,_ 19 Mar. 2026, https://www.britannica.com/place/Zion-hill-Jerusalem. 
 
-Carretta, Vincent. ““Now upon my own Footing.” _Phillis Wheatley: Biography of a Genius in Bondage._ Ebook ed., University of Georgia Press, 2011, pp. 155-188. _ProQuest Ebook Central,_ http://ebookcentral.proquest.com/lib/kwantlen-ebooks/detail.action?docID=1630844.
+Carretta, Vincent. “Now upon my own Footing.” _Phillis Wheatley: Biography of a Genius in Bondage._ Ebook ed., University of Georgia Press, 2011, pp. 155-188. _ProQuest Ebook Central,_ http://ebookcentral.proquest.com/lib/kwantlen-ebooks/detail.action?docID=1630844.
 
 Erkkila, Betsy. “Phillis Wheatley on the Streets of Revolutionary Boston and in the Atlantic World.” _Early American Literature,_ vol. 56, no. 2, University of North Carolina Press, 2021, pp. 351-372, https://www.jstor.org/stable/10.2307/27081922.
 
@@ -95,11 +95,11 @@ Scheick, William J. “Phillis Wheatley's Appropriation of Isaiah.” _Early Ame
 
 _Somerset v. Steuart._ Slavery Law & Power in Early America and the British Empire, 25 November 2026, https://slaverylawpower.org/chapters/revolutionary-atlantics/somerset-v-steuart/.
 
-_The Bible._ King James Version, _Bible Gateway,_ https://www.biblegateway.com/passage/.
+_The Bible._ King James Version, _Bible Gateway,_ https://www.biblegateway.com/.
 
 Thorn, Jennifer. “Phillis Wheatley and New England slavery.” _The Routledge Companion to Black Women’s Cultural Histories,_ edited by Janell Hobson, ed. 1, Routledge, 2021, pp. 120-128. 
 
-“Virginia Gazette - May 7, 1772.” _Virginia Gazette excerpts._ Slavery Law & Power in Early America and the British Empire, 25 November 2026, https://slaverylawpower.org/virginia-gazette-excerpts/.
+“Virginia Gazette - May 7, 1772.” _Virginia Gazette excerpts._ Slavery, Law & Power in Early America and the British Empire, 25 November 2026, https://slaverylawpower.org/virginia-gazette-excerpts/.
 
 William J. Scheick. “Phillis Wheatley's Appropriation of Isaiah.” _Early American Literature,_ vol. 27, no. 2, University of North Carolina Press, 1992, pp. 135-140, https://www.jstor.org/stable/25056895.
 
